@@ -35,7 +35,8 @@ export default function Home() {
         <div className="hero-content">
           <div className="hero-eyebrow">The Next Fellowship 2026</div>
           <h1 className="hero-title">
-            미래를 향한 <i>가장 우아한</i> 도약
+            미래를 향한<br />
+            <i>가장 우아한</i> 도약
           </h1>
           <p className="hero-desc">
             홍천의 인재들을 위한 하이엔드 진로탐색 마스터클래스.<br />
